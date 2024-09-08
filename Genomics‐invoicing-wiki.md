@@ -1,4 +1,4 @@
-Welcome to the genomics-invoicing wiki!  
+Welcome to the genomics-invoicing wiki for Semester 2 Intake, 2024!  
 
 * Here is the [link](https://lucid.app/lucidchart/295c39f2-77b2-4cd8-9a64-bced69e188b7/edit?viewport_loc=-39%2C893%2C3607%2C1855%2C0_0&invitationId=inv_91729030-3e45-4bcf-aac6-ce3bb4682304) to our high-level presentation, which lays out the overall problem.  
 
